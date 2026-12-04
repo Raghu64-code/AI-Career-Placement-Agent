@@ -8,9 +8,7 @@ import {
   BorderStyle,
 } from "docx";
 
-/**
- * Creates a section heading with a crisp ATS bottom border rule
- */
+/* Creates a section heading with a crisp ATS bottom border rule */
 function createSectionHeader(title) {
   return new Paragraph({
     text: title.toUpperCase(),
@@ -34,9 +32,7 @@ function createSectionHeader(title) {
   });
 }
 
-/**
- * Generates an ATS-compliant Word Document (.docx) directly from student resume data
- */
+/* Generates an ATS-compliant Word Document (.docx) directly from student resume data */
 export async function generateDocxResume(resume) {
   const sectionsContent = [];
 
@@ -628,3 +624,4 @@ export async function downloadResumeAsDocx(resume) {
   document.body.removeChild(link);
   URL.revokeObjectURL(link.href);
 }
+  
