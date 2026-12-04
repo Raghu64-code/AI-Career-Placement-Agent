@@ -296,9 +296,7 @@ export function analyzeResumeQuality(resume) {
   };
 }
 
-/**
- * Evaluates how well a resume matches a target Job Description
- */
+/* Evaluates how well a resume matches a target Job Description */
 export function analyzeJobDescriptionMatch(resume, jobDescription) {
   if (!jobDescription || !jobDescription.trim()) {
     return {
@@ -378,3 +376,4 @@ export function analyzeJobDescriptionMatch(resume, jobDescription) {
     suggestions,
   };
 }
+  
