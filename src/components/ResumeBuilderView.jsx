@@ -935,9 +935,7 @@ function ResumeBuilderView({ profile, skills = [], user }) {
         </div>
       )}
 
-      {/* =========================================================================
-          TAB 3: ATS QUALITY & JOB DESCRIPTION MATCH
-          ========================================================================= */}
+      {/* TAB 3: ATS QUALITY & JOB DESCRIPTION MATCH */}
       {activeTab === "ats" && (
         <div style={{ display: "grid", gap: "20px", maxWidth: "980px" }}>
           {/* JOB DESCRIPTION INPUT BOX */}
@@ -1083,7 +1081,7 @@ function ResumeBuilderView({ profile, skills = [], user }) {
               {/* MISSING KEYWORDS */}
               <div>
                 <span style={{ fontSize: "13px", fontWeight: 700, color: "#991b1b", display: "block", marginBottom: "6px" }}>
-                  ⚠️ Missing Keywords from Job Description ({atsMatch.missingKeywords.length})
+                  ⚠️Missing Keywords from Job Description ({atsMatch.missingKeywords.length})
                 </span>
                 {atsMatch.missingKeywords.length > 0 ? (
                   <div style={{ display: "flex", flexWrap: "wrap", gap: "6px" }}>
@@ -1138,3 +1136,5 @@ function ResumeBuilderView({ profile, skills = [], user }) {
 }
 
 export default ResumeBuilderView;
+
+
