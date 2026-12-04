@@ -10,6 +10,7 @@ export const getRoadmap = async (req, res, next) => {
   try {
     let roadmap = await RoadmapProgress.findOne({ user: req.user._id });
 
+  
     if (!roadmap) {
       // Look up targetRole from Profile if available
       const profile = await Profile.findOne({ user: req.user._id });
